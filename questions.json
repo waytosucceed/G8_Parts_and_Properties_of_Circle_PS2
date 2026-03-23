@@ -1,0 +1,185 @@
+{
+  "heading": "G8_Properties of circle",
+  "topics": [
+    {
+      "heading": "Properties of circle",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": ["In a circle, the perpendicular from the center to a chord:"],
+    "options": [
+      { "text": "Bisects the chord" },
+      { "text": "Doubles the chord" },
+      { "text": "Is equal to the chord" },
+      { "text": "Equals diameter" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": ["How many circles can be drawn through three non-collinear points?"],
+    "options": [
+      { "text": "0" },
+      { "text": "2" },
+      { "text": "1" },
+      { "text": "Infinite" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": ["If a chord of a circle is bisected perpendicularly, the line must pass through:"],
+    "options": [
+      { "text": "Any point outside the circle" },
+      { "text": "The centre of the circle" },
+      { "text": "The tangent line" },
+      { "text": "None of these" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": ["In a circle, chord AB = 16 cm. The perpendicular distance from centre O to AB is 15 cm. Find the radius of the circle."],
+    "options": [
+      { "text": "14 cm" },
+      { "text": "15 cm" },
+      { "text": "17 cm" },
+      { "text": "18 cm" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/8.png"
+  },
+  {
+    "questionNo": 5,
+    "question": ["Which of the following is correct?<br>1.  The perpendicular bisector of the chord passes through the centre.<br>2.  Tangent is perpendicular to radius.<br>3.  The angle subtended by the arc of the semicircle at the centre is 180°."],
+    "options": [
+      { "text": "1 only" },
+      { "text": "1 and 2 only" },
+      { "text": "1 and 3 only" },
+      { "text": "1, 2 and 3" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 6,
+    "question": ["If O is the centre of a circle and PQ is a chord, then triangle OPQ is:"],
+    "options": [
+      { "text": "Isosceles" },
+      { "text": "Equilateral" },
+      { "text": "Scalene" },
+      { "text": "Right-angled" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/9.png"
+  },
+  {
+    "questionNo": 7,
+    "question": ["If distances from the centre to two chords are the same, the chords are:"],
+    "options": [
+      { "text": "Parallel" },
+      { "text": "Equal" },
+      { "text": "Longer than diameter" },
+      { "text": "None" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": ["In a circle of radius 50 cm, the chord AB is 60 cm long. The distance from the center is …….?"],
+    "options": [
+      { "text": "40 cm" },
+      { "text": "60 cm" },
+      { "text": "80 cm" },
+      { "text": "Cannot be found" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 9,
+    "question": ["In a circle of radius 25 cm, two equal chords are at a distance of 24 cm from the center. Find chord length."],
+    "options": [
+      { "text": "7 cm" },
+      { "text": "12 cm" },
+      { "text": "14 cm" },
+      { "text": "16 cm" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/11.png"
+  },
+  {
+    "questionNo": 10,
+    "question": ["Equal chords in the same circle are always parallel."],
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 11,
+    "question": ["If two chords subtend equal angles at the centre, then the chords are:"],
+    "options": [
+      { "text": "Equal" },
+      { "text": "Unequal" },
+      { "text": "Parallel" },
+      { "text": "None" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 12,
+    "question": ["In a circle, two equal chords subtend angles of ∠AOB = 70° and ∠COD = x° at the centre. Find x."],
+    "options": [
+      { "text": "35°" },
+      { "text": "70°" },
+      { "text": "110°" },
+      { "text": "140°" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/12.png"
+  },
+  {
+    "questionNo": 13,
+    "question": ["In a circle, arc AB subtends ∠ACB = 60° at point C. What will be the angle subtended by the same arc at another point D on the circle?"],
+    "options": [
+      { "text": "20°" },
+      { "text": "40°" },
+      { "text": "80°" },
+      { "text": "60°" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/13.png"
+  },
+  {
+    "questionNo": 14,
+    "question": ["Arc AB subtends ∠AOB = 80° at the centre. What angle will it subtend at a point C on the circle?"],
+    "options": [
+      { "text": "40°" },
+      { "text": "80°" },
+      { "text": "100°" },
+      { "text": "120°" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 15,
+    "question": ["If ∠APB = 50° at the circumference, what is ∠AOB at the centre?"],
+    "options": [
+      { "text": "25°" },
+      { "text": "50°" },
+      { "text": "125°" },
+      { "text": "100°" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/14.png"
+  }
+
+]
+
+
+    }
+  ]
+}
